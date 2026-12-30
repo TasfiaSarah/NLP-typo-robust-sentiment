@@ -1,0 +1,101 @@
+pair_id,label,sentiment,original_word,typo_word,typo_type,original_text,typo_text
+P001,1,positive,wonderful,wonderfull,character_insertion,"I expected another predictable sequel, but the finale was wonderful.","I expected another predictable sequel, but the finale was wonderfull."
+P002,1,positive,amazing,amazinng,character_insertion,"Even after the credits rolled, I kept thinking about that amazing opening shot.","Even after the credits rolled, I kept thinking about that amazinng opening shot."
+P003,1,positive,delightful,delightfull,character_insertion,What a delightful surprise this quiet documentary turned out to be!,What a delightfull surprise this quiet documentary turned out to be!
+P004,1,positive,brilliant,brillianto,character_insertion,The director made a brilliant choice to keep the ending understated.,The director made a brillianto choice to keep the ending understated.
+P005,1,positive,engaging,engagging,character_insertion,"Despite its long running time, the mystery remained engaging.","Despite its long running time, the mystery remained engagging."
+P006,1,positive,heartwarming,heartwarmming,character_insertion,My grandparents and I shared a heartwarming evening watching this film.,My grandparents and I shared a heartwarmming evening watching this film.
+P007,1,positive,excellent,excelllent,character_insertion,The excellent sound design made every small detail feel important.,The excelllent sound design made every small detail feel important.
+P008,1,positive,impressive,impresssive,character_insertion,Not many debut filmmakers deliver such an impressive first feature.,Not many debut filmmakers deliver such an impresssive first feature.
+P009,1,positive,memorable,memmorable,character_insertion,The final conversation was memorable without becoming sentimental.,The final conversation was memmorable without becoming sentimental.
+P010,1,positive,refreshing,refreshhing,character_insertion,"Finally, a refreshing comedy that does not rely on tired jokes.","Finally, a refreshhing comedy that does not rely on tired jokes."
+P011,0,negative,terrible,terribble,character_insertion,I wish I had skipped the terrible adaptation altogether.,I wish I had skipped the terribble adaptation altogether.
+P012,0,negative,boring,booring,character_insertion,"By the second act, the courtroom scenes had become boring.","By the second act, the courtroom scenes had become booring."
+P013,0,negative,disappointing,disappointting,character_insertion,The supposedly shocking twist was deeply disappointing.,The supposedly shocking twist was deeply disappointting.
+P014,0,negative,awful,awfull,character_insertion,What an awful way to finish an otherwise promising trilogy.,What an awfull way to finish an otherwise promising trilogy.
+P015,0,negative,unconvincing,unconvincinng,character_insertion,Her sudden change of heart felt unconvincing.,Her sudden change of heart felt unconvincinng.
+P016,0,negative,forgettable,forgettablle,character_insertion,I barely remember the plot because the film was so forgettable.,I barely remember the plot because the film was so forgettablle.
+P017,0,negative,annoying,annoyying,character_insertion,The constant camera shake became annoying within minutes.,The constant camera shake became annoyying within minutes.
+P018,0,negative,tedious,teddious,character_insertion,Watching the same argument repeat was tedious.,Watching the same argument repeat was teddious.
+P019,0,negative,mediocre,medioccre,character_insertion,The expensive visual effects could not rescue a mediocre script.,The expensive visual effects could not rescue a medioccre script.
+P020,0,negative,confusing,confusinng,character_insertion,"Without any clear timeline, the story grew confusing.","Without any clear timeline, the story grew confusinng."
+P021,1,positive,fantastic,fantasic,character_deletion,The festival audience gave the fantastic cast a standing ovation.,The festival audience gave the fantasic cast a standing ovation.
+P022,1,positive,beautiful,beautful,character_deletion,I loved how the beautiful lighting changed as the seasons passed.,I loved how the beautful lighting changed as the seasons passed.
+P023,1,positive,captivating,captivting,character_deletion,"From its first frame, the short film was captivating.","From its first frame, the short film was captivting."
+P024,1,positive,inspiring,inspring,character_deletion,"After a difficult week, this inspiring biography lifted my mood.","After a difficult week, this inspring biography lifted my mood."
+P025,1,positive,enjoyable,enjyable,character_deletion,"The story is simple, yet the movie is thoroughly enjoyable.","The story is simple, yet the movie is thoroughly enjyable."
+P026,1,positive,thoughtful,thougtful,character_deletion,A thoughtful script gives even the supporting characters room to grow.,A thougtful script gives even the supporting characters room to grow.
+P027,1,positive,satisfying,satisfing,character_deletion,Few mysteries manage such a satisfying resolution.,Few mysteries manage such a satisfing resolution.
+P028,1,positive,authentic,authntic,character_deletion,The dialogue sounded authentic rather than rehearsed.,The dialogue sounded authntic rather than rehearsed.
+P029,1,positive,charming,charmng,character_deletion,There is something charming about the hand-drawn animation.,There is something charmng about the hand-drawn animation.
+P030,1,positive,compelling,compeling,character_deletion,Its compelling central question stayed with me all weekend.,Its compeling central question stayed with me all weekend.
+P031,0,negative,horrible,horible,character_deletion,I found the exaggerated accents horrible and distracting.,I found the exaggerated accents horible and distracting.
+P032,0,negative,predictable,predictble,character_deletion,The villain reveal was predictable from the first scene.,The villain reveal was predictble from the first scene.
+P033,0,negative,lifeless,lifless,character_deletion,Even the action sequences seemed lifeless.,Even the action sequences seemed lifless.
+P034,0,negative,irritating,iritating,character_deletion,An irritating narrator explained what we could already see.,An iritating narrator explained what we could already see.
+P035,0,negative,pointless,pointles,character_deletion,The final chase felt pointless after the conflict had been resolved.,The final chase felt pointles after the conflict had been resolved.
+P036,0,negative,overlong,overlog,character_deletion,"At nearly three hours, the comedy was painfully overlong.","At nearly three hours, the comedy was painfully overlog."
+P037,0,negative,awkward,akward,character_deletion,The romantic dialogue sounded awkward in every scene.,The romantic dialogue sounded akward in every scene.
+P038,0,negative,repetitive,repetitve,character_deletion,Each episode followed the same repetitive formula.,Each episode followed the same repetitve formula.
+P039,0,negative,shallow,shalow,character_deletion,The characters seemed shallow despite their dramatic backstories.,The characters seemed shalow despite their dramatic backstories.
+P040,0,negative,dreadful,dredful,character_deletion,I regret paying for such a dreadful screening.,I regret paying for such a dredful screening.
+P041,1,positive,fantastic,fantantic,character_substitution,"For once, a fantastic science-fiction story treated its audience with respect.","For once, a fantantic science-fiction story treated its audience with respect."
+P042,1,positive,superb,supevb,character_substitution,The lead actor delivered a superb performance without a single speech.,The lead actor delivered a supevb performance without a single speech.
+P043,1,positive,uplifting,upliftiug,character_substitution,That uplifting closing scene made the long journey worthwhile.,That upliftiug closing scene made the long journey worthwhile.
+P044,1,positive,remarkable,remqrkable,character_substitution,The makeup team achieved remarkable results with practical effects.,The makeup team achieved remqrkable results with practical effects.
+P045,1,positive,inventive,invenlive,character_substitution,An inventive plot kept changing my expectations.,An invenlive plot kept changing my expectations.
+P046,1,positive,moving,movinq,character_substitution,I found the mother-daughter reunion genuinely moving.,I found the mother-daughter reunion genuinely movinq.
+P047,1,positive,hilarious,hilaripus,character_substitution,We laughed through the hilarious restaurant scene.,We laughed through the hilaripus restaurant scene.
+P048,1,positive,powerful,powdrful,character_substitution,One powerful monologue captured the film’s entire message.,One powdrful monologue captured the film’s entire message.
+P049,1,positive,stunning,stunnimg,character_substitution,The mountain landscape looked stunning on the big screen.,The mountain landscape looked stunnimg on the big screen.
+P050,1,positive,rewarding,rewatding,character_substitution,The slow beginning leads to a rewarding final act.,The slow beginning leads to a rewatding final act.
+P051,0,negative,atrocious,atrociows,character_substitution,The sound mixing was atrocious in the theater.,The sound mixing was atrociows in the theater.
+P052,0,negative,weak,wezk,character_substitution,"Without a clear motivation, the antagonist felt weak.","Without a clear motivation, the antagonist felt wezk."
+P053,0,negative,dreary,dreaty,character_substitution,The dreary pacing drained all tension from the premise.,The dreaty pacing drained all tension from the premise.
+P054,0,negative,clumsy,clumzy,character_substitution,A clumsy flashback interrupted the most important conversation.,A clumzy flashback interrupted the most important conversation.
+P055,0,negative,insipid,insipod,character_substitution,The insipid dialogue gave the actors nothing interesting to say.,The insipod dialogue gave the actors nothing interesting to say.
+P056,0,negative,grim,grib,character_substitution,The grim ending felt needlessly cruel rather than meaningful.,The grib ending felt needlessly cruel rather than meaningful.
+P057,0,negative,stilted,stiltad,character_substitution,Every exchange sounded stilted and unnatural.,Every exchange sounded stiltad and unnatural.
+P058,0,negative,bland,blamd,character_substitution,Even the soundtrack was bland and instantly forgettable.,Even the soundtrack was blamd and instantly forgettable.
+P059,0,negative,messy,meszy,character_substitution,The otherwise intriguing mystery ended in a messy explanation.,The otherwise intriguing mystery ended in a meszy explanation.
+P060,0,negative,cringeworthy,cringewortby,character_substitution,Some jokes were so cringeworthy that the audience went silent.,Some jokes were so cringewortby that the audience went silent.
+P061,1,positive,great,gerat,adjacent_transposition,My younger sister called the animated adventure great.,My younger sister called the animated adventure gerat.
+P062,1,positive,perfect,pefrect,adjacent_transposition,The final song was a perfect fit for the closing montage.,The final song was a pefrect fit for the closing montage.
+P063,1,positive,excellent,exclelent,adjacent_transposition,"The editing was excellent, especially during the train sequence.","The editing was exclelent, especially during the train sequence."
+P064,1,positive,original,orignial,adjacent_transposition,"At last, an original premise in a crowded genre.","At last, an orignial premise in a crowded genre."
+P065,1,positive,entertaining,entertianing,adjacent_transposition,"Although the plot is familiar, the ensemble makes it entertaining.","Although the plot is familiar, the ensemble makes it entertianing."
+P066,1,positive,masterful,matserful,adjacent_transposition,The camera movement was masterful in the single-take scene.,The camera movement was matserful in the single-take scene.
+P067,1,positive,joyful,jofyul,adjacent_transposition,The joyful ending brought the entire audience together.,The jofyul ending brought the entire audience together.
+P068,1,positive,magical,maigcal,adjacent_transposition,"To a child, the miniature sets would look magical.","To a child, the miniature sets would look maigcal."
+P069,1,positive,genuine,geunine,adjacent_transposition,Their friendship feels genuine rather than manufactured.,Their friendship feels geunine rather than manufactured.
+P070,1,positive,imaginative,imagniative,adjacent_transposition,The imaginative creature designs deserve recognition.,The imagniative creature designs deserve recognition.
+P071,0,negative,dull,dlul,adjacent_transposition,"The first half was dull, with almost no character development.","The first half was dlul, with almost no character development."
+P072,0,negative,awful,awufl,adjacent_transposition,I left early because the dialogue was awful.,I left early because the dialogue was awufl.
+P073,0,negative,terrible,terirble,adjacent_transposition,The terrible dubbing ruined several emotional scenes.,The terirble dubbing ruined several emotional scenes.
+P074,0,negative,disjointed,disjonited,adjacent_transposition,The disjointed editing made the geography impossible to follow.,The disjonited editing made the geography impossible to follow.
+P075,0,negative,frustrating,frsutrating,adjacent_transposition,It was frustrating to see every question left unanswered.,It was frsutrating to see every question left unanswered.
+P076,0,negative,ridiculous,ridiuclous,adjacent_transposition,The ridiculous plot twist undermined the whole story.,The ridiuclous plot twist undermined the whole story.
+P077,0,negative,monotonous,monotonuos,adjacent_transposition,The monotonous narration put me to sleep.,The monotonuos narration put me to sleep.
+P078,0,negative,unpleasant,unpleasnat,adjacent_transposition,An unpleasant tone spoiled what could have been a fun mystery.,An unpleasnat tone spoiled what could have been a fun mystery.
+P079,0,negative,uninspired,uninsipred,adjacent_transposition,The sequel felt uninspired from beginning to end.,The sequel felt uninsipred from beginning to end.
+P080,0,negative,chaotic,choatic,adjacent_transposition,The chaotic finale introduced too many new characters.,The choatic finale introduced too many new characters.
+P081,1,positive,amazing,amazimg,keyboard_neighbor_substitution,It is amazing how much emotion the actor conveys without words.,It is amazimg how much emotion the actor conveys without words.
+P082,1,positive,good,goos,keyboard_neighbor_substitution,A good balance of humor and suspense kept us watching.,A goos balance of humor and suspense kept us watching.
+P083,1,positive,lovely,lovelt,keyboard_neighbor_substitution,The lovely piano theme returns at exactly the right moment.,The lovelt piano theme returns at exactly the right moment.
+P084,1,positive,warm,wark,keyboard_neighbor_substitution,"The film has a warm, inviting sense of humor.","The film has a wark, inviting sense of humor."
+P085,1,positive,strong,strpng,keyboard_neighbor_substitution,A strong opening establishes the stakes immediately.,A strpng opening establishes the stakes immediately.
+P086,1,positive,clever,cleber,keyboard_neighbor_substitution,The clever visual joke works even without dialogue.,The cleber visual joke works even without dialogue.
+P087,1,positive,funny,funnt,keyboard_neighbor_substitution,I did not expect a documentary to be this funny.,I did not expect a documentary to be this funnt.
+P088,1,positive,sweet,sweey,keyboard_neighbor_substitution,A sweet friendship gives the adventure its emotional center.,A sweey friendship gives the adventure its emotional center.
+P089,1,positive,vivid,vivif,keyboard_neighbor_substitution,Her vivid descriptions made the unseen city feel real.,Her vivif descriptions made the unseen city feel real.
+P090,1,positive,hopeful,hopefuk,keyboard_neighbor_substitution,"Against the odds, the film ends on a hopeful note.","Against the odds, the film ends on a hopefuk note."
+P091,0,negative,bad,baf,keyboard_neighbor_substitution,The bad pacing made the final hour drag.,The baf pacing made the final hour drag.
+P092,0,negative,poor,poir,keyboard_neighbor_substitution,That poor lighting made several nighttime scenes hard to follow.,That poir lighting made several nighttime scenes hard to follow.
+P093,0,negative,flat,flar,keyboard_neighbor_substitution,The delivery was flat even during the climax.,The delivery was flar even during the climax.
+P094,0,negative,fake,faje,keyboard_neighbor_substitution,The supposedly emotional reunion felt fake.,The supposedly emotional reunion felt faje.
+P095,0,negative,slow,slpw,keyboard_neighbor_substitution,The dialogue was slow and full of unnecessary pauses.,The dialogue was slpw and full of unnecessary pauses.
+P096,0,negative,harsh,harah,keyboard_neighbor_substitution,The harsh soundtrack drowned out the actors.,The harah soundtrack drowned out the actors.
+P097,0,negative,tired,tored,keyboard_neighbor_substitution,The tired premise offers nothing that earlier films have not done.,The tored premise offers nothing that earlier films have not done.
+P098,0,negative,cheap,cheao,keyboard_neighbor_substitution,The cheap costumes broke the illusion of the period setting.,The cheao costumes broke the illusion of the period setting.
+P099,0,negative,empty,emoty,keyboard_neighbor_substitution,I came away feeling empty because the ending resolved nothing.,I came away feeling emoty because the ending resolved nothing.
+P100,0,negative,noisy,noisu,keyboard_neighbor_substitution,The noisy action scenes left me exhausted rather than excited.,The noisu action scenes left me exhausted rather than excited.
