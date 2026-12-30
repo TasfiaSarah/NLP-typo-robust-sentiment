@@ -25,8 +25,13 @@ Both models lost 19 percentage points on misspelled sentences.
 3. Upload the CSV from `data/` to your Drive project folder.
 4. Run `02_typo_robustness_test.ipynb`.
 
-Change the Google Drive paths in both notebooks to match your own.
-Trained model files are not included because of their size.
+### Note on file paths
+The Google Drive paths in the notebooks are from my own Drive and will
+not work for you. Before running, mount your Drive and update these to
+your project folder:
+
+- Notebook 1: `output_dir` and `SAVE_DIR`
+- Notebook 2: `MODEL_DIR` and `PROJECT_DIR`
 
 ## Data
 The sentence pairs were generated using ChatGPT and manually reviewed
